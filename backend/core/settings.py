@@ -25,7 +25,7 @@ SECRET_KEY = 'removed'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -121,3 +121,6 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 CORS_ALLOWED_ORIGINS = ["http://localhost:3000"]
+
+import os
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
