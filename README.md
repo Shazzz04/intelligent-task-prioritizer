@@ -43,6 +43,8 @@ python manage.py runserver
 
 Runs at http://localhost:8000 — keep this terminal open.
 
+Optional environment variables: `DJANGO_SECRET_KEY` (set this on a server) and `DJANGO_DEBUG=True` (detailed error pages, local use only).
+
 ### Frontend
 
 ```bash
